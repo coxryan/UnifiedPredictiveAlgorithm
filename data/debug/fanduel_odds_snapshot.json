@@ -1,1052 +1,702 @@
 [
   {
-    "game_id":401756901,
-    "week":4,
-    "home_team":"Utah",
-    "away_team":"Texas Tech",
-    "spread":-2.5
-  },
-  {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
-  },
-  {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
     "game_id":401756901,
     "week":4,
     "home_team":"Utah",
     "away_team":"Texas Tech",
-    "spread":-2.5
+    "spread":-1.5
   },
   {
-    "game_id":401752766,
-    "week":12,
-    "home_team":"Georgia",
-    "away_team":"Texas",
-    "spread":-7.5
+    "game_id":401757175,
+    "week":13,
+    "home_team":"Florida Atlantic",
+    "away_team":"UConn",
+    "spread":3.5
   },
   {
-    "game_id":401752885,
-    "week":9,
-    "home_team":"Indiana",
-    "away_team":"UCLA",
-    "spread":-13.5
+    "game_id":401756901,
+    "week":4,
+    "home_team":"Utah",
+    "away_team":"Texas Tech",
+    "spread":-1.5
   }
 ]
